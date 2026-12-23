@@ -1,6 +1,6 @@
 cask "atoll" do
-  version "1.2.0"
-  sha256 "cca429e5ce50a7f2df7016b6914bfaf53b993829fab7fb2a6bab908b6c1e6287"
+  version "1.3.0"
+  sha256 "59b37289a2278679ea6ba637f9432feaedae5c1a754e184bb356bd221b7c1033"
 
   url "https://github.com/0xdhrv/atoll-wallpaper/releases/download/v#{version}/Atoll.dmg"
   name "Atoll"
